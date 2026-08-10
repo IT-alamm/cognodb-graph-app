@@ -6,7 +6,7 @@ import axios from 'axios'
  * Base URL is read from the VITE_API_BASE_URL environment variable
  * (set in .env) so no credentials are hardcoded.
  *
- * During local development, Vite proxies /api to localhost:8080
+ * During local development, Vite proxies /api to localhost:10000
  * so VITE_API_BASE_URL can be left empty.
  */
 const apiClient = axios.create({

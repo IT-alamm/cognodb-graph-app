@@ -8,7 +8,7 @@ export default defineConfig({
     proxy: {
       // Proxy /api requests to Spring Boot during local development
       '/api': {
-        target: 'http://localhost:8081',
+        target: 'http://localhost:10000',
         changeOrigin: true,
       },
     },
